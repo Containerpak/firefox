@@ -4,7 +4,7 @@
   "name": "Firefox",
   "description": "Fast, private and safe web browser.",
   "version": "155.0.1",
-  "image": "ghcr.io/containerpak/firefox@sha256:4dd4689a6db26bfbf226b071db8f08c37431898175252108c87fde94e5cc3144",
+  "image": "ghcr.io/containerpak/firefox@sha256:b53a808f5acebadc12705ab642876e9256ca7a4720bad0c238a8f0f31c50d3ed",
   "binaries": [
     "/usr/bin/firefox"
   ],
